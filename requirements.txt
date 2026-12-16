@@ -1,0 +1,10 @@
+﻿ultralytics
+opencv-python
+scikit-learn
+streamlit
+pandas
+numpy
+supervision
+inference-sdk
+git+https://github.com/roboflow/sports.git
+lap
