@@ -1,8 +1,0 @@
-﻿venv/
-__pycache__/
-.env
-.streamlit/secrets.toml
-*.mp4
-*.avi
-*.mov
-runs/
