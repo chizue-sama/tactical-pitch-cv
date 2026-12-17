@@ -1,7 +1,7 @@
 Clip,Homography Mode,Mean RMSE (m),Max RMSE (m),Frame-to-Frame Jitter (m),Mean Latency (ms),Throughput (FPS)
-Clip 1 (Stationary Wide VIP),Static H0 (Baseline),19.244,26.364,0.1183,1865.3,0.5
-Clip 1 (Stationary Wide VIP),Raw Keypoints (Unfiltered),18.602,24.717,0.1137,2354.9,0.4
-Clip 1 (Stationary Wide VIP),EMA-Smoothed Homography (Proposed),18.648,26.163,0.1386,2251.2,0.4
-Clip 2 (Panning Broadcast),Static H0 (Baseline),444.292,26158.398,239.9449,586.3,1.7
-Clip 2 (Panning Broadcast),Raw Keypoints (Unfiltered),49.52,237.696,1.5931,614.4,1.6
-Clip 2 (Panning Broadcast),EMA-Smoothed Homography (Proposed),58.412,3734.227,13.0142,638.1,1.6
+Clip 1 (Stationary Wide VIP),Static H0 (Baseline),19.244,26.364,0.1183,2243.6,0.4
+Clip 1 (Stationary Wide VIP),Raw Keypoints (Unfiltered),18.602,24.717,0.1137,2206.8,0.5
+Clip 1 (Stationary Wide VIP),EMA-Smoothed Homography (Proposed),18.648,26.163,0.1386,2100.5,0.5
+Clip 2 (Panning Broadcast),Static H0 (Baseline),444.292,26158.398,239.9449,663.8,1.5
+Clip 2 (Panning Broadcast),Raw Keypoints (Unfiltered),49.52,237.696,1.5931,659.2,1.5
+Clip 2 (Panning Broadcast),EMA-Smoothed Homography (Proposed),58.412,3734.227,13.0142,690.4,1.4
